@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+.navbar {
+  text-decoration: none;
+  background: linear-gradient(-20deg, #004680, #00cfff);
+  padding: 10px 5%;
+  border-radius: 0 0 20px 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0;
+  z-index: 1000;
+  margin: 0;
+  box-sizing: border-box;
+}
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navdiv a img {
+  width: 80px;
+  height: auto;
+}
+.logo-div {
+  display: flex;
+  align-items: center;
+}
+
+.img {
+  box-shadow: 0 0 20px #fff;
+}
+.logo {
+  font-size: 35px;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  margin-left: 0.5rem;
+  animation: 0.4ms;
+  font-family: "Outfit", sans-serif;
+  text-shadow: 0 0 5px skyblue;
+  text-decoration: none;
+}
+.logo:hover {
+  color: #1175bc;
+  text-shadow: 0 0 20px white;
+}
+.nav-links li {
+  list-style: none;
+  display: inline-block;
+  color: antiquewhite;
+}
+.nav-links li a {
+  color: beige;
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 21px;
+  margin-right: 40px;
+  display: block;
+  animation: 0.1ms;
+}
+.nav-links li a:hover {
+  color: #00cfff;
+}
+@media (max-width: 1000px) {
+  .nav-links li a {
+    display: none;
+  }
+  .body {
+    zoom: 40%;
+  }
+}
+/*BATAS NAVIGASI*/
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-position: center;
+  background-image: url("img/mpk2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.login-box {
+  width: 450px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: antiquewhite;
+  padding: 40px 50px;
+  border-radius: 15px;
+}
+.login-box h1 {
+  text-align: center;
+  font-size: 36px;
+}
+.login-box .isi {
+  width: 100%;
+  height: 20px;
+  margin: 30px 0;
+}
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  height: 50px;
+  background: transparent;
+  border: none;
+  outline: none;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  padding: 20px 45px 20px 20px;
+  font-weight: bold;
+}
+input[type="text"]::placeholder,
+input[type="password"]::placeholder {
+  color: #cccccc;
+}
+input[type="text"],
+input[type="password"] {
+  color: antiquewhite;
+}
+
+.Remember label input {
+  accent-color: #fff;
+  margin-right: 3px;
+}
+
+.Remember a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.login-box .Remember {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: -15px 0 15px 0;
+}
+
+.login-box .btnlogin {
+  width: 100%;
+  height: 45px;
+  background: #fff;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  animation: 0.1s ease-in-out;
+}
+.btnlogin:hover {
+  background:linear-gradient(-20deg, #00cfff, #fff);
+} 
+
+
+/*--INI PEMISAH ANTARAR LOGIN DAN PELAJAR.HTML*/
+
+.pelajar {
+  /* for background */
+  padding-top: 100px;
+  background-attachment: fixed;
+  background-image: url(img/algen.JPG);
+  background-size: cover;
+  background-position: center;
+}
+.box {
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: beige;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.bagan-clean {
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  padding: 50px 20px;
+  background-color: transparent; /* Atau warna tema Anda */
+  color: black; /* Sesuaikan dengan background website Anda */
+}
+
+.root-box {
+  margin-bottom: 60px;
+  color: beige;
+}
+
+.root-box h1 {
+  font-size: 3rem;
+  margin: 0;
+  text-shadow: 0 0 3px whitesmoke;
+}
+.root-box h2 {
+  font-size: 4rem;
+}
+.root-box p {
+  font-size: 2rem;
+}
+
+.branches-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.item-column {
+  font-size: 1.5em;
+  background: rgba(0, 0, 0, 0.1); /* Kotak transparan tipis */
+  padding: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  min-width: 200px;
+  transition: transform 0.3s;
+  color: beige;
+}
+
+.item-column:hover {
+  transform: translateY(-10px); /* Efek melayang saat kursor di atasnya */
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.item-column h3 {
+  margin-top: 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 10px;
+}
+
+.sub-info {
+  margin: 10px 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Gentures23" />
+    <meta
+      name="keywords"
+      content="Gentures, Gentures23, 23gentures, angkatan23,angkatan 23 Gentures, Gentures Al-Zaytun"
+    />
+    <title>Gentures</title>
+    <link rel="shortcut icon" href="img/log_gen2.png" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <header>
+    <nav class="navbar">
+      <div class="navdiv">
+        <div class="logo-div">
+          <a href="logen.html"
+            ><img src="img/log_gen3.png" alt="Logo Gentures" loading="eager"
+          /></a>
+          <a href="logen.html" class="logo">GENTURES</a>
+        </div>
+        <ul class="sidebar">
+          <li onclick="hideSidebar()">
+            <button class="menu-sidebar">
+              <img src="img/tclose.png"
+            /></button>
+          </li>
+          <li><a href="index.html" class="tmbl">BERANDA</a></li>
+          <li><a href="Pelajar.html" class="tmbl">PELAJAR</a></li>
+          <li><a href="MPK.html" class="tmbl">MPK</a></li>
+          <li><a href="OPMAZ.html" class="tmbl">OPMAZ</a></li>
+          <li><a href="zaytun.html" class="tmbl">AL-ZAYTUN</a></li>
+        </ul>
+        <ul class="nav-links" id="navMenu">
+          <li class="hideOnMobile">
+            <a href="index.html" class="tmbl">BERANDA</a>
+          </li>
+          <li class="hideOnMobile">
+            <a href="Pelajar.html" class="tmbl">PELAJAR</a>
+          </li>
+          <li class="hideOnMobile"><a href="MPK.html" class="tmbl">MPK</a></li>
+          <li class="hideOnMobile">
+            <a href="OPMAZ.html" class="tmbl">OPMAZ</a>
+          </li>
+          <li class="hideOnMobile">
+            <a href="zaytun.html" class="tmbl">AL-ZAYTUN</a>
+          </li>
+          <li onclick="showSidebar()">
+            <button class="menu-sidebar"
+              ><img
+                src="img/tmenu.png"
+                alt="Ikon Saya"
+                width="1px"
+                height="1px"
+            /></button>
+          </li>
+        </ul>
+      </div>
+
+      <script>
+        function showSidebar() {
+          const sidebar = document.querySelector(".sidebar");
+          sidebar.style.right = "0px";
+        }
+
+        function hideSidebar() {
+          const sidebar = document.querySelector(".sidebar");
+          sidebar.style.right = "-170px";
+        }
+      </script>
+    </nav>
+  </header>
+  <body>
+    <section class="carousel">
+      <div class="imghome">
+        <img src="img/allgen.png" alt="jae" loading="eager" />
+      </div>
+      <div class="imghome">
+        <img src="img/mpk_ketua.png" alt="jae" loading="eager" />
+      </div>
+      <div class="imghome">
+        <img src="img/mpk1.png" alt="jae" loading="eager" />
+      </div>
+      <div class="imghome">
+        <img src="img/zaytun.png" alt="jae" loading="eager" />
+      </div>
+      <div class="imghome">
+        <img src="img/rla.png" alt="jae" loading="eager" />
+      </div>
+    </section>
+    <div class="tombol">
+      <h1>THIS IS OUR TOGETHERNESS</h1>
+      <div class="grup-tombol">
+        <a href="7.html" class="tombl">7th</a>
+        <a href="8.html" class="tombl">8th</a>
+        <a href="9.html" class="tombl">9th</a>
+        <a href="10.html" class="tombl">10th</a>
+        <a href="11.html" class="tombl">11th</a>
+        <a href="12.html" class="tombl">12th</a>
+      </div>
+    </div>
+  </body>
+  <footer>
+    <div class="teks">
+      <h3>Media Sosial Gentures</h3>
+      <br />
+      <p>
+        Instagram :
+        <a href="https://instagram.com/official.gentures">
+          @official.gentures</a
+        >
+      </p>
+      <p>
+        Youtube :<a href="https://youtube.com/@Gentures.Official">
+          @Gentures.Official</a
+        >
+      </p>
+      <br />
+      <h3>Media Sosial Al-Zaytun</h3>
+      <br />
+      <p>
+        Instagram :
+        <a href="https://instagram.com/alzaytun_indonesia">
+          @alzaytun_indonesia</a
+        >
+      </p>
+      <p>
+        Youtube :<a href="https://youtube.com/@AlZaytunOfficial">
+          @AlZaytunOfficial</a
+        >
+      </p>
+      <p>
+        Website :<a href="https://www.al-zaytun.sch.id">
+          www.al-zaytun.sch.id</a
+        >
+      </p>
+      <br />
+      <hr />
+    </div>
+  </footer>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Gentures23" />
+    <meta
+      name="keywords"
+      content="Gentures, Gentures23, 23gentures, angkatan23,angkatan 23 Gentures, Gentures Al-Zaytun"
+    />
+    <title>Gentures</title>
+    <link rel="shortcut icon" href="img/log_gen2.png" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <header>
+    <nav class="navbar">
+      <div class="navdiv">
+        <div class="logo-div">
+          <a href="logen.html"
+            ><img src="img/log_gen2.png" alt="Logo Gentures" loading="eager"
+          /></a>
+          <a href="logen.html" class="logo">GENTURES</a>
+        </div>
+        <ul class="sidebar">
+          <li onclick="hideSidebar()">
+            <button class="menu-sidebar">
+              <img src="img/tclose.png" />
+            </button>
+          </li>
+          <li><a href="index.html" class="tmbl">BERANDA</a></li>
+          <li><a href="Pelajar.html" class="tmbl">PELAJAR</a></li>
+          <li><a href="MPK.html" class="tmbl">MPK</a></li>
+          <li><a href="OPMAZ.html" class="tmbl">OPMAZ</a></li>
+          <li><a href="zaytun.html" class="tmbl">AL-ZAYTUN</a></li>
+        </ul>
+        <ul class="nav-links" id="navMenu">
+          <li class="hideOnMobile">
+            <a href="index.html" class="tmbl">BERANDA</a>
+          </li>
+          <li class="hideOnMobile">
+            <a href="Pelajar.html" class="tmbl">PELAJAR</a>
+          </li>
+          <li class="hideOnMobile"><a href="MPK.html" class="tmbl">MPK</a></li>
+          <li class="hideOnMobile">
+            <a href="OPMAZ.html" class="tmbl">OPMAZ</a>
+          </li>
+          <li class="hideOnMobile">
+            <a href="zaytun.html" class="tmbl">AL-ZAYTUN</a>
+          </li>
+          <li onclick="showSidebar()">
+            <button class="menu-sidebar">
+              <img
+                src="img/tmenu.png"
+                alt="Ikon Saya"
+                width="1px"
+                height="1px"
+              />
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <script>
+        function showSidebar() {
+          const sidebar = document.querySelector(".sidebar");
+          sidebar.style.right = "0px";
+        }
+
+        function hideSidebar() {
+          const sidebar = document.querySelector(".sidebar");
+          sidebar.style.right = "-170px";
+        }
+      </script>
+    </nav>
+  </header>
+  <body>
+    <div class="atasan">
+      <h1>MPK</h1>
+      <p1>Majelis Permusyawaratan Rakyat</p1>
+      <p>angkatan 23 Gentures</p>
+      <br />
+      <br />
+      <h1>STRUKTURAL ORGANISASI</h1>
+    </div>
+    <main class="kotak">
+      <section class="bagkotak">
+        <div class="bagkotakk">
+          <h3>
+            KETUA MPK <br /><img src="img/han2.png" /><br />
+            Muhammad Farhan Al Huda
+          </h3>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

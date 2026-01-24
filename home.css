@@ -1,0 +1,755 @@
+* {
+  font-family: "Outfit", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  text-decoration: none;
+  position: sticky;
+  background: linear-gradient(-270deg, #127dae); /* Biru Navy Transparan */
+  padding: 0 2%;
+  border-radius: 0 0 20px 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0;
+  z-index: 1000;
+  margin: 0;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+}
+.navdiv {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.navdiv a img {
+  width: 80px;
+  height: auto;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fffdfe;
+  text-transform: uppercase;
+  margin-left: 0.5rem;
+  animation: 0.4s;
+  font-family: "Outfit", sans-serif;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.logo:hover {
+  color: #00cfff;
+}
+.logo-div {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li {
+  list-style: none;
+  color: #00a8e8;
+  padding: 0%;
+}
+.nav-links li a {
+  color: #fffdfe;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 21px;
+  animation: 0.1ms;
+}
+.nav-links li a:hover {
+  color: #00cfff;
+}
+
+.sidebar {
+  font-size: 15px;
+  font-weight: 700;
+  position: fixed;
+  gap: 30px;
+  top: 0;
+  right: 0%;
+  height: 100vh;
+  width: 170px;
+  right: -170px;
+  z-index: 999;
+  background: #118fc9;
+  backdrop-filter: blur(10px);
+  box-shadow: -10px 0 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  list-style: none;
+  transition: 0.3s ease;
+}
+
+.menu-sidebar {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  outline: none;
+}
+
+.sidebar li {
+  width: 100%;
+}
+.sidebar a {
+  width: 100%;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.6);
+  transition: all 0.1s ease;
+}
+.sidebar li img {
+  height: 4rem;
+  padding-top: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.sidebar li img:hover {
+  transform: scale(1.1);
+}
+.sidebar .tmbl:hover {
+  color: white;
+}
+
+.nav-links li:last-child img {
+  width: 50px; /* Sesuaikan ukuran di sini (misal 30px, 35px, 40px) */
+  height: auto; /* Agar gambar tidak gepeng */
+  cursor: pointer; /* Agar kursor berubah jadi jari telunjuk saat disorot */
+  transition: 0.1s; /* Efek halus saat ukuran berubah */
+}
+
+/* Opsional: Efek saat disentuh/hover */
+.nav-links li:last-child img:hover {
+  transform: scale(1.1); /* Membesar sedikit saat disentuh */
+}
+
+@media (max-width: 1000px) {
+  .nav-links li:last-child img,
+  .sidebar li img,
+  .navdiv a img,
+  .logo {
+    transform: scale(0.9);
+  }
+  .logo {
+    margin-left: 0.1rem;
+  }
+
+  .hideOnMobile {
+    display: none;
+  }
+  .nav-links li:not(:last-child) {
+    display: none;
+  }
+  .nav-links li:last-child {
+    display: block;
+  }
+  .sidebar a {
+    color: #fff;
+  }
+}
+@media (max-width: 700px) {
+  .nav-links li:last-child img,
+  .sidebar li img,
+  .navdiv a img {
+    transform: scale(0.6);
+  }
+  .sidebar {
+    width: 100px;
+    right: -100px;
+    font-size: 10px;
+    gap: 20px;
+  }
+}
+/* Batas Navigasi*/
+/* Batas Navigasi*/
+/* Batas Navigasi*/
+
+/*INI BAGIAN INDEX.HTML*/
+
+body {
+  background-color: #c2ecfe;
+}
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  width: 100%;
+  anchor-name: --carousel;
+  scroll-marker-group: after;
+}
+.carousel::scroll-marker-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.5em;
+}
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+.carousel::scroll-button(right),
+.carousel::scroll-button(left) {
+  content: "→";
+  border: none;
+  background-color: #118fc9;
+  font-family: Consolas;
+  color: #fff;
+  font-size: 1.5rem;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  padding-bottom: 0.1em;
+  cursor: pointer;
+  position: fixed;
+  position-anchor: --carousel;
+  position-area: right center;
+  translate: -110%;
+  opacity: 60%;
+}
+.carousel::scroll-button(left) {
+  content: "← ";
+  position-anchor: --carousel;
+  position-area: left center;
+  translate: 110%;
+}
+.carousel::scroll-button(right):disabled,
+.carousel::scroll-button(left):disabled {
+  opacity: 0%;
+  cursor: auto;
+}
+
+.imghome {
+  width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.imghome::scroll-marker {
+  margin-top: 0.5em;
+  content: "";
+  height: 0.7em;
+  width: 0.7em;
+  background-color: #118fc9;
+  border-radius: 50%;
+  opacity: 80%;
+}
+.imghome::scroll-marker:target-current {
+  background-color: #fefefd;
+}
+
+.imghome img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+/*Buat Gambar Awal, masih index*/
+
+.tombol {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 50px 5%;
+}
+.tombol h1 {
+  text-align: center;
+  font-size: 8vh;
+  color: #fefefd;
+  text-shadow: 0 10px 15px #3096b8;
+}
+.grup-tombol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.tombl {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 120px;
+  height: 120px;
+  padding: 2rem;
+
+  background: linear-gradient(-55deg, #00cfff, #43b2f6);
+  box-shadow: 0 0px 20px rgba(0, 168, 232, 1);
+  color: #f0f0f0;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: all 0.3s ease-in;
+  box-shadow: 0 0 10px;
+  font-size: 2rem;
+  font-family: "Funnel Display", sans-serif;
+  font-weight: 700;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.tombl:hover {
+  background: linear-gradient(135deg, #00a8e8, #00cfff);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 168, 232, 0.7);
+}
+@media (max-width: 1000px) {
+  .imghome {
+    padding-top: 4rem;
+  }
+  .tombol h1 {
+    font-size: 4.5vh;
+  }
+  .tombl {
+    padding: 1rem;
+  }
+  .carousel::scroll-button(right),
+  .carousel::scroll-button(left) {
+    font-size: 1rem;
+    width: 30px;
+    height: 30px;
+  }
+  .imghome::scroll-marker {
+    width: 0.5em;
+    height: 0.5em;
+  }
+  .grup-tombol {
+    gap: 25px;
+  }
+  .tombl {
+    width: 80px;
+    height: 80px;
+    padding: 2rem;
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+  .tombol {
+    gap: 30px;
+  }
+}
+@media (max-width: 500px) {
+  .tombol h1 {
+    font-size: 3.5vh;
+  }
+  .tombl {
+    padding: 0.8rem;
+  }
+  .carousel::scroll-button(right),
+  .carousel::scroll-button(left) {
+    font-size: 0.8rem;
+    width: 25px;
+    height: 25px;
+  }
+}
+/* Tombol Album GTRS, masih index*/
+
+footer {
+  padding: 8px;
+  text-align: left;
+  background: linear-gradient(40deg, #177dae);
+}
+.teks {
+  padding: 5rem 5rem;
+  color: azure;
+}
+.teks p {
+  margin-left: 3rem;
+}
+.teks p a {
+  text-decoration: none;
+  color: azure;
+}
+
+.teks p :hover {
+  color: aqua;
+  text-shadow: 0 0 4px #00cfff;
+}
+@media (max-width: 500px) {
+  .teks {
+    font-size: small;
+    padding: 3rem 3rem;
+  }
+  .teks p {
+    margin-left: 0.8rem;
+  }
+}
+/*Footer dari index.html*/
+
+/* ini bagian pelajar.html*/
+/* ini bagian pelajar.html*/
+/* ini bagian pelajar.html*/
+.pelajar {
+  padding-top: 150px;
+  background: url(img/allgen3.png);
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: repeat;
+  background-size: cover;
+}
+.pelajar h1 {
+  color: #fffdfe;
+  text-shadow: 0 10px 20px #003566;
+}
+
+/*background pelajar.html*/
+
+.bagan-clean {
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  padding: 0px;
+  background-color: transparent; /* Atau warna tema Anda */
+  color: #007ea7; /* Sesuaikan dengan background website Anda */
+}
+.root-box {
+  margin-bottom: 60px;
+  color: #fffdfe;
+  text-shadow: 0 10px 20px #003566;
+  padding: 1em;
+}
+.root-box h2 {
+  color: #fffdfe;
+  font-size: 4rem;
+}
+.root-box p {
+  font-size: 2rem;
+}
+
+.branches-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.item-column {
+  font-size: 1.5em;
+  padding: 20px;
+  border: 3px solid #fffdfe;
+  border-radius: 15px;
+  min-width: 200px;
+  transition: transform 0.3s;
+  color: #fffdfe;
+}
+
+.item-column:hover {
+  transform: translateY(-10px); /* Efek melayang saat kursor di atasnya */
+  background: rgba(0, 168, 232, 0.1);
+  box-shadow: 0 10px 20px #1b263b;
+}
+
+.item-column h3 {
+  margin-top: 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 10px;
+}
+
+.sub-info {
+  margin: 10px 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/*Buat bagian asrama*/
+/* Buat bagian asrama */
+.asrama-container {
+  padding: 80px 5%;
+  margin-top: 4em;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.ascard {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: rgba(255, 255, 255, 0.105);
+  border: 2px solid #fffdfe; /* Lebih tipis agar lebih elegan */
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+  transition: 0.3s;
+}
+
+.aspel1 {
+  margin-right: auto;
+  margin-left: 0%;
+}
+.aspel2 {
+  direction: rtl;
+  margin-right: 0%;
+  margin-left: auto;
+}
+
+.teks-as {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #fffdfe;
+  direction: ltr; /* Penting agar teks tidak ikut terbalik */
+}
+.teks-as h3 {
+  font-size: 2em;
+}
+
+.ascard img {
+  width: 305px; /* Sedikit dikecilkan agar proporsional */
+  height: auto;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.105);
+  transition: 0.1s ease-in-out;
+}
+
+.ascard img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 5px #1b263b;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.ascard,
+.asrama-container h1 {
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+/* Responsif Mobile */
+@media (max-width: 768px) {
+  .pelajar h1 {
+    font-size: 2em;
+  }
+  .item-column {
+    font-size: 1em;
+    padding: 10px;
+    min-width: none;
+  }
+  .ascard,
+  .ascard.aspel2 {
+    flex-direction: column;
+    direction: ltr;
+    text-align: center;
+    padding: 15px;
+  }
+  .ascard img {
+    width: 100%;
+    height: auto;
+  }
+  .gedong{
+    flex-direction: column;
+  }
+}
+.gedung h1 {
+  margin-bottom: 1em;
+}
+.gedong {
+  display: flex;
+  min-width: 10em;
+  padding: 40px 7%;
+  gap: 30px;
+}
+.gedong h3 {
+  font-size: 2em;
+  color: #fffdfe;
+}
+.gedong p {
+  color: #fffdfe;
+}
+.gdong1,
+.gdong2 {
+  flex: 1;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.105);
+  border: 2px solid #fffdfe; /* Lebih tipis agar lebih elegan */
+  padding: 60px 7%;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+}
+
+.gedung img {
+  max-width: 350px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.gdong1,
+.gdong2,
+.gedung h1 {
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+/* Bagan Jumlah pelajar GTRS, masih pelajar.html*/
+
+/* ini BAGIAN punya MPK.html*/
+/* ini BAGIAN punya MPK.html*/
+/* ini BAGIAN punya MPK.html*/
+body {
+  text-align: center;
+}
+.atasan {
+  padding-top: 4em;
+  font-size: 2em;
+}
+.atasan p {
+  font-size: 0.8em;
+}
+.kotak {
+  width: 100%;
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bagkotak {
+  justify-content: center;
+  position: absolute;
+  align-items: center;
+  width: 500px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: antiquewhite;
+  padding: 20px 50px;
+  border-radius: 15px;
+}
+.bagkotakk {
+  font-size: 30px;
+  font-weight: 800;
+}
+.bagkotakk img {
+  height: 200px;
+}
+
+/*ININ BAGIAN PUNYA OPMAZ*/
+/*ININ BAGIAN PUNYA OPMAZ*/
+/*ININ BAGIAN PUNYA OPMAZ*/
+
+/*INI BAGIAN PUNYA ZAYTUN*/
+/*INI BAGIAN PUNYA ZAYTUN*/
+/*INI BAGIAN PUNYA ZAYTUN*/
+.jae {
+  flex-direction: column;
+  padding-top: 110px;
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-bottom: 30px;
+  background-image: url(img/rla1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+h1 {
+  text-align: center;
+  font-size: 70px;
+  padding-bottom: 10px;
+  color: #fffdfe;
+  text-shadow: 0 10px 20px #003566;
+  margin-bottom: 0.5em;
+}
+
+.box {
+  align-items: center;
+  color: #fffdfe;
+  text-shadow: 0 0 20px #003566;
+  background: rgba(255, 255, 255, 0.105);
+  border: 2px solid #fffdfe; /* Lebih tipis agar lebih elegan */
+  padding: 60px 7%;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+}
+.motto {
+  font-size: 50px;
+}
+.visi {
+  font-size: 30px;
+}
+.misi {
+  font-size: 25px;
+}
+.takhsis {
+  font-size: 25px;
+  text-align: left;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.box {
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+/*ini bagian LOGO GENTURES /LOGEN.HTML*/
+/*ini bagian LOGO GENTURES /LOGEN.HTML*/
+/*ini bagian LOGO GENTURES /LOGEN.HTML*/
+
+.logen {
+  text-align: center;
+  padding-top: 10em;
+  background-image: url(img/algen.jpg);
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.isi {
+  color: azure;
+}
+.isi h3 {
+  font-size: 35px;
+}
+.arti {
+  font-size: 50px;
+}
+.motto {
+  font-size: 70px;
+}
+.makna {
+  font-size: 40px;
+}
+.periode {
+  font-size: 50px;
+}
