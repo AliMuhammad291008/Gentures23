@@ -13,17 +13,17 @@
     
     <div class="form-group">
       <label for="nama">Nama</label>
-      <input type="text" id="nama" name="Nama" placeholder="Contoh: Mohamad Noval Maulidi" required>
+      <input type="text" id="nama" name="nama" placeholder="Contoh: Mohamad Noval Maulidi" required>
     </div>
 
     <div class="form-group">
       <label for="peran">Siapa kamu?</label>
-      <input type="text" id="peran" name="Peran" placeholder="Contoh: Pelajar Angkatan 23" required>
+      <input type="text" id="peran" name="peran" placeholder="Contoh: Pelajar Angkatan 23" required>
     </div>
 
     <div class="form-group">
       <label for="pesan">Pesan</label>
-      <textarea id="pesan" name="Pesan" rows="5" placeholder="Tuliskan saran, kritik, atau keluh kesahmu dengan bahasa yang baik..." required></textarea>
+      <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan saran, kritik, atau keluh kesahmu dengan bahasa yang baik..." required></textarea>
     </div>
 
     <input type="text" name="_gotcha" style="display:none;" tabindex="-1" autocomplete="off">

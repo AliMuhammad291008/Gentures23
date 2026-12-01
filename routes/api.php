@@ -103,3 +103,5 @@ Route::get('/lihat-saran', function () {
         'daftar_saran' => $semuaSaran
     ]);
 });
+
+Route::post('/saran', [SaranController::class, 'simpan']);

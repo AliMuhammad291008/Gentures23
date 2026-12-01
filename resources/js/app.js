@@ -216,13 +216,13 @@ if (formSaran) {
         dataForm.append('pesan', document.getElementById('pesan').value);
 
         // Tembak langsung ke API lokal backend-mu
-        fetch('/api/saran', {
+        fetch('http://localhost:8000/api/saran', {
             method: 'POST',
             body: dataForm,
             headers: {
                 'X-Requested-With': 'XMLHttpRequest'
             }
-        })
+        })  
         .then(response => response.json())
         .then(hasil => {
             if (hasil.status === 'sukses') {

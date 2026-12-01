@@ -13,9 +13,11 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // 1. Mengizinkan akses API dari Frontend beda port (CORS/Sanctum)
+        $middleware->statefulApi();
     })
     ->withExceptions(function (Exceptions $exceptions): void {
+        // 2. Memastikan semua error di route API dikembalikan sebagai JSON
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*'),
         );

@@ -56,4 +56,24 @@ class AuthController extends Controller
         // 2. Arahkan kembali ke halaman beranda
         return redirect('/');
     }
+
+public function simpan(Request $request)
+    {
+        // 1. Validasi Data yang Masuk
+        $validated = $request->validate([
+            'nama'  => 'required|string|max:100',
+            'peran' => 'required|string|max:50',
+            'pesan' => 'required|string',
+        ]);
+
+        // 2. (Opsional) Simpan ke Database
+        // Jika kamu sudah punya Model Saran, aktifkan baris ini:
+        // \App\Models\Saran::create($validated);
+
+        // 3. Kirimkan Balasan Format JSON ke Frontend
+        return response()->json([
+            'status' => 'sukses',
+            'pesan'  => 'Saran dan masukan kamu berhasil diterima oleh server Laravel!'
+        ], 200);
+    }
 }
