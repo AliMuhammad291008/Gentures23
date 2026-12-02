@@ -4309,3 +4309,9 @@ body.page-beranda {
   .page-beranda .video-item:hover { transform: none; }
 }
 /* >>> AKHIR RESPONSIVE BERANDA <<< */
+
+html, body.page-beranda { max-width: 100%; overflow-x: hidden; }
+
+/* sidebar tertutup tidak boleh ikut dihitung lebar halaman */
+.sidebar:not(.active) { visibility: hidden; transition: right .4s cubic-bezier(.25,.8,.25,1), visibility 0s .4s; }
+.sidebar.active { visibility: visible; transition: right .4s cubic-bezier(.25,.8,.25,1), visibility 0s 0s; }
