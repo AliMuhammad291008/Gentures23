@@ -29,14 +29,15 @@
         @endif
 
         <li onclick="showSidebar(event)" id="menuBtn">
-          <button class="menu-sidebar">
+          <button class="menu-sidebar" type="button" aria-label="Buka menu">
             <img src="{{ asset('img/tmenu.png') }}" alt="Menu" style="width: 25px;"> 
           </button>
         </li>
       </ul>
 
       <ul class="sidebar" id="mySidebar">
-        <li onclick="hideSidebar()"></li>
+        <!-- li pertama dulu kosong (tidak ada yang bisa diketuk). Sekarang berisi ikon silang; onclick tetap hideSidebar() -->
+        <li onclick="hideSidebar()" aria-label="Tutup menu"><i class="fa-solid fa-xmark"></i></li>
         <li><a href="/" class="tmbl">Beranda</a></li>
         <li><a href="/zaytun" class="tmbl">Al-Zaytun</a></li>
         
