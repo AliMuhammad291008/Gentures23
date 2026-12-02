@@ -3961,49 +3961,6 @@ h2.title[id],
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(255, 153, 0, 0.4);
   }
-
-  /* Responsif HP */
-  @media (max-width: 768px) {
-    .saran-section {
-      padding: 40px 16px;
-    }
-
-    .saran-container {
-      flex-direction: column;
-      padding: 25px 18px;
-      gap: 24px;
-      box-sizing: border-box;
-    }
-
-    .saran-teks {
-      min-width: 0;
-      width: 100%;
-      margin: 0;
-      text-align: left;
-    }
-
-    .saran-teks h2 {
-      font-size: 1.75rem;
-    }
-
-    .saran-teks p {
-      font-size: 1rem;
-      margin-bottom: 15px;
-    }
-
-    .saran-ilustrasi {
-      font-size: 4rem;
-      margin-top: 10px;
-    }
-
-    .saran-form-box {
-      min-width: 0;
-      width: 100%;
-      padding: 22px 18px;
-      box-sizing: border-box;
-    }
-  }
-
 /* ==========================================================================
    >>> RESPONSIVE BERANDA (DITAMBAHKAN) <<<
    Letakkan blok ini di PALING BAWAH app.css agar menimpa aturan lama.
@@ -4293,21 +4250,79 @@ body.page-beranda {
    10. SARAN & KRITIK (saran_index)
    -------------------------------------------------------------------------- */
 /* min-width: 400px pada form = penyebab utama horizontal scroll di HP */
+/* --------------------------------------------------------------------------
+   10. SARAN & KRITIK (saran_index) - RESPONSIF HP & TABLET
+   -------------------------------------------------------------------------- */
 @media (max-width: 900px) {
-  .page-beranda .saran-section { padding: 56px 5%; }
-  .page-beranda .saran-container { gap: 24px; padding: 32px 24px; }
+  .saran-section,
+  .page-beranda .saran-section {
+    padding: 56px 16px;
+  }
+
+  .saran-container,
+  .page-beranda .saran-container {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    padding: 32px 24px;
+    box-sizing: border-box;
+  }
+
+  .saran-teks,
+  .saran-form-box,
   .page-beranda .saran-teks,
-  .page-beranda .saran-form-box { flex: 1 1 100%; min-width: 0; width: 100%; box-sizing: border-box; }
-  .page-beranda .saran-teks { margin: 0; }
+  .page-beranda .saran-form-box {
+    flex: none;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+  }
 }
+
 @media (max-width: 768px) {
-  .page-beranda .saran-container { border-radius: 22px; padding: 24px 16px; }
-  .page-beranda .saran-form-box { padding: 20px 16px; align-self: stretch; }
-  .page-beranda .saran-teks h2 { font-size: 1.6rem; gap: 10px; }
-  .page-beranda .saran-teks p { font-size: 1rem; line-height: 1.7; margin-bottom: 16px; }
-  .page-beranda .saran-ilustrasi { font-size: 4rem; margin-top: 8px; }
+  .saran-container,
+  .page-beranda .saran-container {
+    border-radius: 22px;
+    padding: 24px 16px;
+  }
+
+  .saran-form-box,
+  .page-beranda .saran-form-box {
+    padding: 20px 16px;
+    align-self: stretch;
+  }
+
+  .saran-teks h2,
+  .page-beranda .saran-teks h2 {
+    font-size: 1.6rem;
+    gap: 10px;
+  }
+
+  .saran-teks p,
+  .page-beranda .saran-teks p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .saran-ilustrasi,
+  .page-beranda .saran-ilustrasi {
+    font-size: 4rem;
+    margin-top: 8px;
+  }
+
+  .form-group input,
+  .form-group textarea,
   .page-beranda .form-group input,
-  .page-beranda .form-group textarea { font-size: 16px; padding: 13px; }   /* 16px mencegah auto-zoom iOS */
+  .page-beranda .form-group textarea {
+    font-size: 16px;
+    padding: 13px;
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
 
 /* --------------------------------------------------------------------------
